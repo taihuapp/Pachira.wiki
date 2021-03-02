@@ -10,4 +10,4 @@ For those Quicken users, these concepts are very similar to the ones in Quicken.
 
 
 
-Prev:[Moving from Quicken to Pachira](https://github.com/taihuapp/Pachira/wiki/Moving-from-Quicken-to-Pachira)
+Prev: [Moving from Quicken to Pachira](https://github.com/taihuapp/Pachira/wiki/Moving-from-Quicken-to-Pachira)
