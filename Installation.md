@@ -48,4 +48,5 @@ For Linux/Mac, locate Pachira installation directory, run the shell script `runP
 
 
 Prev: [Home](https://github.com/taihuapp/Pachira/wiki/Home)
+
 Next: [Moving from Quicken to Pachira](https://github.com/taihuapp/Pachira/wiki/Moving-from-Quicken-to-Pachira)
