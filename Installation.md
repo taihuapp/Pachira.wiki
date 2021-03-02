@@ -45,3 +45,6 @@ For Windows, locate Pachira installation directory, double click `runPachira.bat
 to run.
 
 For Linux/Mac, locate Pachira installation directory, run the shell script `runPachira.sh`
+
+
+Prev: [Home](https://github.com/taihuapp/Pachira/wiki/Home)    Next: 
