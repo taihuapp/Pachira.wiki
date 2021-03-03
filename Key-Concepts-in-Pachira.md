@@ -1,7 +1,7 @@
 There are a few key concepts in Pachira.
 
 * Database
-* Account
+* [Account](https://github.com/taihuapp/Pachira/wiki/Account)
 * Transaction
 * Category
 
@@ -9,5 +9,9 @@ For those Quicken users, these concepts are very similar to the ones in Quicken.
 
 
 
+***
+
 
 Prev: [Moving from Quicken to Pachira](https://github.com/taihuapp/Pachira/wiki/Moving-from-Quicken-to-Pachira)
+
+Next: [Account](https://github.com/taihuapp/Pachira/wiki/Account)
