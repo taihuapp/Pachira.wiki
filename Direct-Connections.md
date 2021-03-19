@@ -24,4 +24,4 @@ After link an account to a direct connection, the account transactions now can b
 If one manually entered transactions before the download, the downloaded transactions will still show up as duplicates.  One can right click the download transaction and select 'merge'.
 
 ### Alternative to Direct Connect
-If for whatever reason one does not want to or cannot use Direct Connect.  There is an alternative to download transactions using web access.  Many financial institutions will allow online users to export transactions in Microsoft Money (.OFX) format.  Pachira can import downloaded .OFX files.
+If for whatever reason one does not want to or cannot use Direct Connect.  There is an alternative to download transactions using web access.  Many financial institutions allow online users to export transactions in Microsoft Money (.OFX) format through web browsers.  Pachira can import the downloaded .OFX files.
