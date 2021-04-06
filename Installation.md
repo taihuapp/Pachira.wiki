@@ -1,6 +1,6 @@
 ## Install Pachira
 
-Installing Pachira is very simple.  To install Pachira, simply go to [the latest release page](https://github.com/taihuapp/Pachira/releases/latest), download Pachira-v0.6.0.0.zip package, unpack it in desired directory on your own computer.
+Installing Pachira is very simple.  To install Pachira, simply go to [the latest release page](https://github.com/taihuapp/Pachira/releases/latest), download Pachira.zip package, unpack it in desired directory on your own computer.
 
 For Java/JavaFX programmers, you can clone the git repository, then build and
 install on your own computer.
