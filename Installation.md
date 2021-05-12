@@ -43,7 +43,19 @@ the lib subdirectory.  For example, if you unpack the JavaFX SDK for Windows at
 
 [Download JavaFX MacOS X SDK 11.0.2](https://gluonhq.com/download/javafx-11-0-2-sdk-mac)
 
+## Build Pachira on your own Computer
+The following commands clones and builds Pachira on a Ubuntu 20.04:
 
+`sudo apt update && sudo apt upgrade`
+
+`sudo apt install git maven openjdk-11-jdk openjfx`
+
+`git clone https://github.com/taihuapp/Pachira`
+
+`cd Pachira; mvn install`
+
+After successful completion of these commands, a copy of Pachira will be build in the directory `target`.
+You can copy the directory `target` to your desired location and run the command `runPachira.sh` inside it.
 
 Prev: [Home](https://github.com/taihuapp/Pachira/wiki/Home)
 
