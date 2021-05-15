@@ -13,6 +13,7 @@ Pachira is written in Java with JavaFX.  It runs on computers with Java and Java
 <br/><br/>
 
 <img src="https://github.com/taihuapp/Pachira/wiki/pic1.png"/>
+<figcaption>Pachira Screenshot</figcaption>
 
 <br/><br/>
 
