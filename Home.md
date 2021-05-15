@@ -6,8 +6,14 @@ Pachira is written in Java with JavaFX.  It runs on computers with Java and Java
 
 ### Why Pachira?
 
-* Pachira is an open source application, it is free, you don't have to pay annual subscription to anybody.
-* Pachira works on different operation systems, the same application, same data file can be used in Windows, Linux, and macOS X.
+* Privacy: Pachira runs on your own computer.  The data resides on your own computer.  You own your data, you control your data.
+* Free: Pachira is an open source application, it is free, you don't have to pay annual subscription to anybody.
+* Multi-platform: Pachira works on different operation systems, the same application, same data file can be used in Windows, Linux, and macOS X.
 
-![](https://raw.githubusercontent.com/wiki/taihuapp/Pachira/pic1.png)
+<br/><br/>
+
+<img src="https://github.com/taihuapp/Pachira/wiki/pic1.png"/>
+
+<br/><br/>
+
 Next: [Installation](https://github.com/taihuapp/Pachira/wiki/Installation)
