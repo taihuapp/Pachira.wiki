@@ -32,7 +32,7 @@ the links here or google your own instructions.
 ## Install JavaFX SDK
 
 JavaFX SDK can be downloaded from [Gluon](https://gluonhq.com/products/javafx/). Simply download
-the package, unpack in any directory you like and set environment variable PATH_TO_FX to
+the package, unpack in any directory you like and set environment variable PATH\_TO\_FX to
 the lib subdirectory.  For example, if you unpack the JavaFX SDK for Windows at
 `C:\Program Files\Java\javafx-sdk-11.0.2\`, then set environment variable PATH_TO_FX to
 `C:\Program Files\Java\javafx-sdk-11.0.2\lib`
@@ -56,6 +56,8 @@ The following commands clones and builds Pachira on a Ubuntu 20.04:
 
 After successful completion of these commands, a copy of Pachira will be build in the directory `target`.
 You can copy the directory `target` to your desired location and run the command `runPachira.sh` inside it.
+
+****
 
 Prev: [Home](https://github.com/taihuapp/Pachira/wiki/Home)
 

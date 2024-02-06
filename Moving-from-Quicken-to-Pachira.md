@@ -7,3 +7,8 @@ In Pachira, File -> New to create a brand new data file, then File -> Import -> 
 ## Note about lot matching
 Quicken does not export lot matching information in stocks/mutual funds transactions.  If you are not using FIFO matching rule, then you need to manually select matching lot after importing.
 
+****
+
+Prev: [Installation](https://github.com/taihuapp/Pachira/wiki/Installation.html)
+
+Next: [Key Concepts in Pachira](https://github.com/taihuapp/Pachira/wiki/Key-Concepts-in-Pachira)

@@ -3,3 +3,9 @@ For regularly occurred banking transactions, such as paychecks, utility bills, c
 Once a reminder is saved, one can click 'Enter' button to enter the regularly schedule transaction, or 'Skip' if that's what needed. 
 
 ![](https://github.com/taihuapp/Pachira/wiki/images/reminder.png)
+
+****
+
+Prev: [Account](https://github.com/taihuapp/Pachira/wiki/Account)
+
+Next: [Direct Connection](https://github.com/taihuapp/Pachira/wiki/Direct-Connection)
