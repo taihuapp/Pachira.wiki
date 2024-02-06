@@ -16,23 +16,31 @@ The remaining file would contain transactions to be imported.
 Any line with empty Account Name or empty Date would be skipped.
 Currently, only the folllowing Action types are supported:
 
+[emacs can't render markdown table]::
+[so raw html code is used for the table below]::
 
-|Action|Description|
-|------|-----------|
-|BUY   |Buy shares |
-|SELL  |Sale shares|
-|DIV|Cash dividend|
-|REINVDIV|Reinvest dividend|
-|INTINC|Interest income|
-|REINVINT|Reinvest interest|
-|CGLONG|Long-term capital gain|
-|CGMID|Mid-term capital gain|
-|CGSHORT|Short-term capital gain|
-|REINVLG|Reinvest long-term capital gain|
-|REINVMD|Reinvest mid-term capital gain|
-|REINVSH|Reinvest short-term capital gain|
-|DEPOSIT|Deposit into the account|
-|WITHDRAW|Withdraw from the account|
+<table>
+	<tr><th align="left">Action</th><th align="left">Description</th></tr>
+	<tr><td>BUY   </td><td>Buy shares </td></tr>
+	<tr><td>SELL  </td><td>Sale shares</td></tr>
+	<tr><td>DIV</td><td>Cash dividend</td></tr>
+	<tr><td>REINVDIV</td><td>Reinvest dividend</td></tr>
+	<tr><td>INTINC</td><td>Interest income</td></tr>
+	<tr><td>REINVINT</td><td>Reinvest interest</td></tr>
+	<tr><td>CGLONG</td><td>Long-term capital gain</td></tr>
+	<tr><td>CGMID</td><td>Mid-term capital gain</td></tr>
+	<tr><td>CGSHORT</td><td>Short-term capital gain</td></tr>
+	<tr><td>REINVLG</td><td>Reinvest long-term capital gain</td></tr>
+	<tr><td>REINVMD</td><td>Reinvest mid-term capital gain</td></tr>
+	<tr><td>REINVSH</td><td>Reinvest short-term capital gain</td></tr>
+	<tr><td>DEPOSIT</td><td>Deposit into the account</td></tr>
+	<tr><td>WITHDRAW</td><td>Withdraw from the account</td></tr>
+</table>
+
+Once the csv file is ready, in Pachira, select 
+File -> Import... -> Transactions - CSV
+to import the transactions.
+
 
 ****
 
