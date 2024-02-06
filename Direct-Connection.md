@@ -25,3 +25,8 @@ If one manually entered transactions before the download, the downloaded transac
 
 ### Alternative to Direct Connect
 If for whatever reason one does not want to or cannot use Direct Connect.  There is an alternative to download transactions using web access.  Many financial institutions allow online users to export transactions in Microsoft Money (.OFX) format through web browsers.  Pachira can import the downloaded .OFX files.  But please try not to mix downloading with Direct Connect and importing web downloaded .OFX files.  Some institutions (PNC for example) use different transaction ID in Direct Connect and in web downloaded .OFX files.
+
+****
+
+Prev: [Reminder](https://github.com/taihuapp/Pachira/wiki/Reminder)
+
