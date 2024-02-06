@@ -28,5 +28,4 @@ If for whatever reason one does not want to or cannot use Direct Connect.  There
 
 ****
 
-Prev: [Reminder](https://github.com/taihuapp/Pachira/wiki/Reminder)
-
+Prev: [Import Transaction CSV](https://github.com/taihuapp/Pachira/wiki/Import-Transaction-CSV)
