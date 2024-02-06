@@ -9,6 +9,6 @@ Quicken does not export lot matching information in stocks/mutual funds transact
 
 ****
 
-Prev: [Installation](https://github.com/taihuapp/Pachira/wiki/Installation.html)
+Prev: [Installation](https://github.com/taihuapp/Pachira/wiki/Installation)
 
 Next: [Key Concepts in Pachira](https://github.com/taihuapp/Pachira/wiki/Key-Concepts-in-Pachira)
